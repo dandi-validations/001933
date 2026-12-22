@@ -1,0 +1,59 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-22 14:46:59,973 [    INFO] Validating 27 files
+2026-12-22 14:47:17,602 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:47:18,155 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:47:19,773 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:47:20,153 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:47:20,796 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:47:21,188 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:47:21,191 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:47:21,303 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:47:22,100 [    INFO] [1/27] sub-688-calb-wt/sub-688-calb-wt_ses-2025-12-17-0007_behavior.nwb: 2 issues
+2026-12-22 14:47:22,504 [    INFO] [2/27] sub-3743-anxa-gs/sub-3743-anxa-gs_ses-2025-01-24-0004_behavior.nwb: 2 issues
+2026-12-22 14:47:24,770 [    INFO] [3/27] sub-966-calb-wt/sub-966-calb-wt_ses-2026-04-23-0003_behavior.nwb: 2 issues
+2026-12-22 14:47:25,558 [    INFO] [4/27] sub-848-calb-gs/sub-848-calb-gs_ses-2025-12-17-0006_behavior.nwb: 2 issues
+2026-12-22 14:47:26,224 [    INFO] [5/27] sub-4561-anxa-wt/sub-4561-anxa-wt_ses-2025-07-02-0003_behavior.nwb: 2 issues
+2026-12-22 14:47:26,744 [    INFO] [6/27] sub-935-calb-gs/sub-935-calb-gs_ses-2026-04-23-0004_behavior.nwb: 2 issues
+2026-12-22 14:47:26,955 [    INFO] [7/27] sub-4005-anxa-gs/sub-4005-anxa-gs_ses-2025-08-13-0002_behavior.nwb: 2 issues
+2026-12-22 14:47:27,340 [    INFO] [8/27] sub-4004-anxa-gs/sub-4004-anxa-gs_ses-2025-08-13-0001_behavior.nwb: 2 issues
+2026-12-22 14:47:36,433 [    INFO] [9/27] sub-4398-anxa-wt/sub-4398-anxa-wt_ses-2025-05-02-0001_behavior.nwb: 2 issues
+2026-12-22 14:47:36,566 [    INFO] [10/27] sub-740-calb-gs/sub-740-calb-gs_ses-2026-03-24-0003_behavior.nwb: 2 issues
+2026-12-22 14:47:37,964 [    INFO] [11/27] sub-4558-anxa-wt/sub-4558-anxa-wt_ses-2025-05-20-0001_behavior.nwb: 2 issues
+2026-12-22 14:47:38,284 [    INFO] [12/27] sub-4007-anxa-gs/sub-4007-anxa-gs_ses-2025-08-13-0005_behavior.nwb: 2 issues
+2026-12-22 14:47:41,466 [    INFO] [13/27] sub-3948-anxa-wt/sub-3948-anxa-wt_ses-2025-01-27-0002_behavior.nwb: 2 issues
+2026-12-22 14:47:42,040 [    INFO] [14/27] sub-4652-anxa-gs/sub-4652-anxa-gs_ses-2025-05-20-0003_behavior.nwb: 2 issues
+2026-12-22 14:47:42,288 [    INFO] [15/27] sub-4401-anxa-wt/sub-4401-anxa-wt_ses-2025-07-02-0005_behavior.nwb: 2 issues
+2026-12-22 14:47:42,392 [    INFO] [16/27] sub-4253-anxa-wt/sub-4253-anxa-wt_ses-2025-08-14-0003_behavior.nwb: 2 issues
+2026-12-22 14:47:50,864 [    INFO] [17/27] sub-1803-calb-wt/sub-1803-calb-wt_ses-2025-11-10-0002_behavior.nwb: 2 issues
+2026-12-22 14:47:52,278 [    INFO] [18/27] sub-4885-anxa-gs/sub-4885-anxa-gs_ses-2025-01-24-0002_behavior.nwb: 2 issues
+2026-12-22 14:47:52,603 [    INFO] [19/27] sub-671-calb-wt/sub-671-calb-wt_ses-2026-03-19-0000_behavior.nwb: 2 issues
+2026-12-22 14:47:52,742 [    INFO] [20/27] sub-4651-anxa-gs/sub-4651-anxa-gs_ses-2025-07-02-0001_behavior.nwb: 2 issues
+2026-12-22 14:47:54,904 [    INFO] [21/27] sub-852-calb-gs/sub-852-calb-gs_ses-2025-12-17-0003_behavior.nwb: 2 issues
+2026-12-22 14:47:56,896 [    INFO] [22/27] sub-302-calb-gs/sub-302-calb-gs_ses-2025-11-10-0005_behavior.nwb: 2 issues
+2026-12-22 14:47:57,026 [    INFO] [23/27] sub-3947-anxa-wt/sub-3947-anxa-wt_ses-2025-01-27-0000_behavior.nwb: 2 issues
+2026-12-22 14:47:57,204 [    INFO] [24/27] sub-741-calb-gs/sub-741-calb-gs_ses-2026-03-24-0004_behavior.nwb: 2 issues
+2026-12-22 14:48:00,966 [    INFO] [25/27] sub-3742-anxa-gs/sub-3742-anxa-gs_ses-2025-01-24-0006_behavior.nwb: 2 issues
+2026-12-22 14:48:01,398 [    INFO] [26/27] sub-306-calb-gs/sub-306-calb-gs_ses-2025-11-10-0009_behavior.nwb: 2 issues
+2026-12-22 14:48:01,440 [    INFO] [27/27] sub-673-calb-wt/sub-673-calb-wt_ses-2026-03-19-0004_behavior.nwb: 2 issues
+2026-12-22 14:48:03,090 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 81
+By severity:
+  ERROR: 54
+  INFO: 27
+By validator:
+  pynwb: 54
+  dandi: 27
+By standard:
+  NWB: 54
+  DANDI-LAYOUT: 27
+2026-12-22 14:48:03,091 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.46.57Z-3993.log
+2026-12-22 14:48:04,027 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.48.04Z-11701.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
